@@ -1,16 +1,15 @@
 {
     "id": "cloudflare_api",
-    "name": "Cloudflare API Client (Dev)",
-    "version": "1.3.0",
+    "version": "2.0.0",
     "author": "tom",
-    "description": "",
-    "dependencies": [
-        {
-            "id": "settings",
-            "min": "1.2.0"
-        }
-    ],
+    "name": "Cloudflare API Client",
+    "dependencies": [],
+    "minCliVersion": "2.7.0",
+    "minPhpVersion": "8.3.0",
     "operatingSystems": [
-        "windows"
-    ]
+        "windows",
+        "linux"
+    ],
+    "architectures": [],
+    "description": "Manages the DNS records of a Cloudflare domain"
 }
