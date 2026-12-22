@@ -1,15 +1,12 @@
 {
     "id": "cloudflare_api",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "author": "tom",
     "name": "Cloudflare API Client",
     "dependencies": [],
     "minCliVersion": "2.7.0",
     "minPhpVersion": "8.3.0",
-    "operatingSystems": [
-        "windows",
-        "linux"
-    ],
+    "operatingSystems": [],
     "architectures": [],
-    "description": "Manages the DNS records of a Cloudflare domain"
+    "description": "Answers the website's calls through communicator2_server too (cloudflare_api.status, zone, hostnameStatus and addHostnameAlias)"
 }

@@ -33,4 +33,4 @@ The credentials are stored base64 encoded in the PHP-CLI settings file, which hi
 - **addHostnameAlias(string $hostname, string $target, ?int $port=null, int $defaultPort=25565, string $srvService="minecraft"):array**: Makes a hostname an alias of another with a DNS only CNAME record, plus an SRV record if the port isn't the default. It does nothing to a hostname that already has records, and refuses a target that goes through Cloudflare's proxy, as that doesn't pass Minecraft connections. Returns ['success', 'error', 'created'].
 - **lastError():string**: Why the last call that failed failed.
 
-The website can use status, zone, hostnameStatus and addHostnameAlias through the communicator server.
+The website can use status, zone, hostnameStatus and addHostnameAlias through communicator2_server (as cloudflare_api.zone and so on), or the old communicator server.

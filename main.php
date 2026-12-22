@@ -400,6 +400,22 @@ class cloudflare_api{
     /**
      * @internal
      */
+    /**
+     * The calls cloudflare_api answers in communicator2_server, as cloudflare_api.<name>, for the website.
+     * @internal
+     */
+    public static function communicator2Handlers():array{
+        return [
+            'status' => fn() => self::status(),
+            'zone' => fn() => self::configuredZone(),
+            'hostnameStatus' => fn(mixed $hostname, mixed $target, mixed $kind="minecraft") => self::hostnameStatus($hostname, $target, $kind),
+            'addHostnameAlias' => fn(mixed $hostname, mixed $target, mixed $port=null, mixed $defaultPort=25565, mixed $kind="minecraft") => self::addHostnameAlias($hostname, $target, $port, $defaultPort, $kind),
+        ];
+    }
+    /**
+     * The same for the old communicator_server.
+     * @internal
+     */
     public static function communicatorServerActions():array{
         return [
             "status" => [
